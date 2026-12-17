@@ -15,9 +15,9 @@
     }
   ],
   "require": {
-    "php": "^7.4|^8.0",
+    "php": "^7.4 || ^8.0",
     "ext-mbstring": "*",
-    "predis/predis": "^1.1"
+    "predis/predis": "^2.4"
   },
   "autoload": {
     "psr-4": {
